@@ -26,11 +26,11 @@ x install nanoid
 
 ## OpenSSF Scorecard 评分
 
-总评分: **6.5 / 10**
+总评分: **6.4 / 10**
 
 评分最低的几项:
 
-- **Code-Review** (3/10) — Found 9/30 approved changesets -- score normalized to 3
+- **Code-Review** (3/10) — Found 10/30 approved changesets -- score normalized to 3
 - **Packaging** (-1/10) — packaging workflow not detected
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
@@ -47,7 +47,7 @@ x install nanoid
 
 ## 流行度
 
-- **Star**: 27,148 · **Fork**: 1,196 · **开放 issue**: 270 · **贡献者**: 154
+- **Star**: 27,151 · **Fork**: 1,208 · **开放 issue**: 270 · **贡献者**: 154
 
 ## 累计统计
 
@@ -57,12 +57,12 @@ x install nanoid
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 2 | 0 | 0 | 0 | 2 |
-| last60d | 2026-10-01 | 2 | 6 | 0 | 3 | 0 | 7 |
-| 90d | 2026-09-01 | 3 | 9 | 1 | 4 | 0 | 22 |
-| last180d | 2026-06-03 | 16 | 16 | 1 | 8 | 0 | 77 |
-| 360d | 2025-12-05 | 22 | 46 | 1 | 16 | 0 | 140 |
-| last720d | 2024-12-10 | 32 | 62 | 1 | 27 | 0 | 196 |
+| 30d | 2026-11-01 | 0 | 2 | 0 | 0 | 0 | 2 |
+| last60d | 2026-10-02 | 2 | 5 | 0 | 3 | 0 | 7 |
+| 90d | 2026-09-02 | 3 | 9 | 1 | 4 | 0 | 22 |
+| last180d | 2026-06-04 | 16 | 16 | 1 | 8 | 0 | 77 |
+| 360d | 2025-12-06 | 22 | 46 | 1 | 16 | 0 | 140 |
+| last720d | 2024-12-11 | 32 | 62 | 1 | 27 | 0 | 196 |
 
 ## 改进这些数据
 
@@ -73,4 +73,4 @@ nanoid 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T08:46:11Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T16:34:48Z._
