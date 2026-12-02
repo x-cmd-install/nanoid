@@ -7,7 +7,7 @@ about:
   latestVersion: "6.0.2"
   latestRelease: "6.0.2"
   latestPrerelease: ""
-  collectedAt: 2026-12-01T16:34:40Z
+  collectedAt: 2026-12-02T23:24:56Z
 timeline:
   created: 2017-08-05
   lastCommit: 2026-11-25
@@ -15,12 +15,12 @@ timeline:
   lastRelease: 2026-10-05
   lastPrerelease: 
 popularity:
-  star: 27151
+  star: 27153
   watcher: 157
-  fork: 1208
+  fork: 1212
   release: 37
   contributor: 154
-  pullRequest: 319
+  pullRequest: 318
   issue: 270
 language:
   JavaScript: 34473
@@ -29,7 +29,7 @@ language:
 totalBytes: 36020
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 0
     mergedPR: 2
     openPR: 0
@@ -37,7 +37,7 @@ recent:
     openIssue: 0
     commit: 2
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 2
     mergedPR: 5
     openPR: 0
@@ -45,7 +45,7 @@ recent:
     openIssue: 0
     commit: 7
   last90d:
-    since: 2026-09-02
+    since: 2026-09-03
     release: 3
     mergedPR: 9
     openPR: 1
@@ -53,7 +53,7 @@ recent:
     openIssue: 0
     commit: 22
   last180d:
-    since: 2026-06-04
+    since: 2026-06-05
     release: 16
     mergedPR: 16
     openPR: 1
@@ -61,7 +61,7 @@ recent:
     openIssue: 0
     commit: 77
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 22
     mergedPR: 46
     openPR: 1
@@ -69,7 +69,7 @@ recent:
     openIssue: 0
     commit: 140
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 32
     mergedPR: 62
     openPR: 1
@@ -85,7 +85,7 @@ total:
   commit: 1294
 ---
 path: /home/runner/.x-repo/github.com/ai/nanoid
-collectedAt: 2026-12-01T16:34:41Z
+collectedAt: 2026-12-02T23:24:58Z
 loc:
   Yaml:
     code: 1084
