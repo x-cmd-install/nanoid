@@ -14,11 +14,11 @@ x install nanoid
 
 ## Code insight
 
-Total: **2,204** lines of code across **23** files in the top 5 languages.
+Total: **2,221** lines of code across **23** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Yaml | 1,084 | 0 | 271 | 2 |
+| Yaml | 1,101 | 0 | 275 | 2 |
 | JavaScript | 960 | 104 | 158 | 15 |
 | Json | 105 | 0 | 0 | 1 |
 | TypeScript | 41 | 131 | 9 | 4 |
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `6.0.2` (2026-10-05)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-16
 
 ## Popularity
 
-- **Stars**: 27,149 · **Forks**: 1,583 · **Open issues**: 270 · **Contributors**: 155
+- **Stars**: 27,146 · **Forks**: 1,104 · **Open issues**: 270 · **Contributors**: 155
 
 ## Totals (cumulative)
 
-- **Releases**: 37 · **Merged PRs**: 258 · **Open PRs**: 2 · **Closed issues**: 270 · **Open issues**: 0 · **Commits**: 1295
+- **Releases**: 37 · **Merged PRs**: 258 · **Open PRs**: 3 · **Closed issues**: 270 · **Open issues**: 0 · **Commits**: 1297
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 2 | 0 | 0 | 0 | 2 |
-| last60d | 2026-10-17 | 0 | 3 | 0 | 2 | 0 | 3 |
-| 90d | 2026-09-17 | 2 | 10 | 1 | 4 | 0 | 16 |
-| last180d | 2026-06-19 | 12 | 17 | 1 | 8 | 0 | 58 |
-| 360d | 2025-12-21 | 22 | 47 | 1 | 16 | 0 | 141 |
-| last720d | 2024-12-26 | 32 | 63 | 1 | 27 | 0 | 197 |
+| 30d | 2026-11-18 | 0 | 2 | 1 | 0 | 0 | 4 |
+| last60d | 2026-10-19 | 0 | 3 | 1 | 0 | 0 | 5 |
+| 90d | 2026-09-19 | 2 | 10 | 2 | 4 | 0 | 18 |
+| last180d | 2026-06-21 | 10 | 17 | 2 | 8 | 0 | 60 |
+| 360d | 2025-12-23 | 22 | 47 | 2 | 16 | 0 | 143 |
+| last720d | 2024-12-28 | 32 | 63 | 2 | 27 | 0 | 199 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for nanoid lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T15:24:16Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:31:24Z._
