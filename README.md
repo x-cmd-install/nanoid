@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 27,149 · **Forks**: 953 · **Open issues**: 270 · **Contributors**: 155
+- **Stars**: 27,148 · **Forks**: 942 · **Open issues**: 270 · **Contributors**: 155
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 1 | 1 | 0 | 0 | 3 |
-| last60d | 2026-10-26 | 0 | 3 | 1 | 0 | 0 | 5 |
-| 90d | 2026-09-26 | 2 | 9 | 2 | 4 | 0 | 17 |
-| last180d | 2026-06-28 | 8 | 16 | 2 | 7 | 0 | 55 |
-| 360d | 2025-12-30 | 22 | 47 | 2 | 15 | 0 | 143 |
-| last720d | 2025-01-04 | 32 | 63 | 2 | 27 | 0 | 199 |
+| 30d | 2026-11-26 | 0 | 1 | 1 | 0 | 0 | 3 |
+| last60d | 2026-10-27 | 0 | 3 | 1 | 0 | 0 | 5 |
+| 90d | 2026-09-27 | 2 | 9 | 2 | 4 | 0 | 17 |
+| last180d | 2026-06-29 | 8 | 16 | 2 | 7 | 0 | 55 |
+| 360d | 2025-12-31 | 22 | 47 | 2 | 15 | 0 | 143 |
+| last720d | 2025-01-05 | 32 | 62 | 2 | 27 | 0 | 199 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for nanoid lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:17:14Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:04:56Z._
