@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 1 | 1 | 0 | 0 | 3 |
-| last60d | 2026-10-29 | 0 | 3 | 2 | 0 | 0 | 5 |
-| 90d | 2026-09-29 | 2 | 8 | 2 | 4 | 0 | 17 |
-| last180d | 2026-07-01 | 8 | 15 | 3 | 7 | 0 | 55 |
-| 360d | 2026-01-02 | 22 | 47 | 3 | 15 | 0 | 143 |
-| last720d | 2025-01-07 | 32 | 61 | 3 | 27 | 0 | 199 |
+| 30d | 2026-11-29 | 0 | 1 | 1 | 0 | 0 | 3 |
+| last60d | 2026-10-30 | 0 | 3 | 2 | 0 | 0 | 5 |
+| 90d | 2026-09-30 | 2 | 8 | 2 | 4 | 0 | 17 |
+| last180d | 2026-07-02 | 8 | 15 | 3 | 7 | 0 | 55 |
+| 360d | 2026-01-03 | 22 | 47 | 3 | 15 | 0 | 143 |
+| last720d | 2025-01-08 | 32 | 61 | 3 | 27 | 0 | 199 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for nanoid lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T06:50:16Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:19:05Z._
