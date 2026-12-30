@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 27,150 · **Forks**: 942 · **Open issues**: 270 · **Contributors**: 155
+- **Stars**: 27,149 · **Forks**: 943 · **Open issues**: 270 · **Contributors**: 155
 
 ## Totals (cumulative)
 
-- **Releases**: 37 · **Merged PRs**: 258 · **Open PRs**: 3 · **Closed issues**: 270 · **Open issues**: 0 · **Commits**: 1297
+- **Releases**: 37 · **Merged PRs**: 258 · **Open PRs**: 4 · **Closed issues**: 270 · **Open issues**: 0 · **Commits**: 1297
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 1 | 1 | 0 | 0 | 3 |
-| last60d | 2026-10-30 | 0 | 3 | 2 | 0 | 0 | 5 |
-| 90d | 2026-09-30 | 2 | 8 | 2 | 4 | 0 | 17 |
-| last180d | 2026-07-02 | 8 | 15 | 3 | 7 | 0 | 55 |
-| 360d | 2026-01-03 | 22 | 47 | 3 | 15 | 0 | 143 |
-| last720d | 2025-01-08 | 32 | 61 | 3 | 27 | 0 | 199 |
+| 30d | 2026-11-30 | 0 | 1 | 2 | 0 | 0 | 3 |
+| last60d | 2026-10-31 | 0 | 3 | 3 | 0 | 0 | 5 |
+| 90d | 2026-10-01 | 2 | 7 | 3 | 3 | 0 | 17 |
+| last180d | 2026-07-03 | 8 | 15 | 4 | 7 | 0 | 55 |
+| 360d | 2026-01-04 | 22 | 47 | 4 | 15 | 0 | 143 |
+| last720d | 2025-01-09 | 32 | 61 | 4 | 27 | 0 | 196 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for nanoid lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:19:05Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:41:43Z._
