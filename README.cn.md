@@ -30,8 +30,8 @@ x install nanoid
 
 评分最低的几项:
 
-- **Code-Review** (3/10) — Found 10/30 approved changesets -- score normalized to 3
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Code-Review** (3/10) — Found 10/30 approved changesets -- score normalized to 3
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## 源代码
@@ -57,12 +57,12 @@ x install nanoid
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 1 | 2 | 0 | 0 | 3 |
-| last60d | 2026-10-31 | 0 | 3 | 3 | 0 | 0 | 5 |
-| 90d | 2026-10-01 | 2 | 7 | 3 | 3 | 0 | 17 |
-| last180d | 2026-07-03 | 8 | 15 | 4 | 7 | 0 | 55 |
-| 360d | 2026-01-04 | 22 | 47 | 4 | 15 | 0 | 143 |
-| last720d | 2025-01-09 | 32 | 61 | 4 | 27 | 0 | 196 |
+| 30d | 2026-12-01 | 0 | 1 | 2 | 0 | 0 | 3 |
+| last60d | 2026-11-01 | 0 | 3 | 3 | 0 | 0 | 5 |
+| 90d | 2026-10-02 | 2 | 6 | 3 | 3 | 0 | 17 |
+| last180d | 2026-07-04 | 8 | 15 | 4 | 7 | 0 | 55 |
+| 360d | 2026-01-05 | 22 | 47 | 4 | 15 | 0 | 143 |
+| last720d | 2025-01-10 | 32 | 61 | 4 | 27 | 0 | 196 |
 
 ## 改进这些数据
 
@@ -73,4 +73,4 @@ nanoid 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261230.yml` · 2026-12-30T06:41:43Z._
+_数据快照: `data/card/261231.yml` · 2026-12-31T06:38:29Z._
